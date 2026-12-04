@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Card Sort Academy",
+    "slug": "card-sort-academy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F3D2E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cardsort.academy"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F3D2E"
+      },
+      "package": "com.cardsort.academy"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

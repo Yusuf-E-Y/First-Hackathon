@@ -5,6 +5,11 @@
 
 ---
 
+
+<div align="center">
+  <img src="Assets/image.jpg" alt="Card Sort Academy — sıralama algoritmaları oyun ekranı" style="border-radius: 16px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); max-width: 100%; width: 720px; display: block; margin: 0 auto;" />
+</div>
+
 ## 📱 Nasıl Çalıştırılır?
 
 Projeniz hem fiziksel mobil cihazlarda (iOS & Android) hem de web tarayıcısında çalışmaya hazır durumdadır:
